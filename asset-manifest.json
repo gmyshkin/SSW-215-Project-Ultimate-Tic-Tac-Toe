@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SSW-215-Project-Ultimate-Tic-Tac-Toe/static/css/main.3b5bddac.css",
+    "main.js": "/SSW-215-Project-Ultimate-Tic-Tac-Toe/static/js/main.168f7a63.js",
+    "index.html": "/SSW-215-Project-Ultimate-Tic-Tac-Toe/index.html",
+    "main.3b5bddac.css.map": "/SSW-215-Project-Ultimate-Tic-Tac-Toe/static/css/main.3b5bddac.css.map",
+    "main.168f7a63.js.map": "/SSW-215-Project-Ultimate-Tic-Tac-Toe/static/js/main.168f7a63.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b5bddac.css",
+    "static/js/main.168f7a63.js"
+  ]
+}
